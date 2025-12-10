@@ -5,6 +5,8 @@
 Live Demo: [Your Vercel URL]  
 Portfolio Project showcasing data analysis, anomaly detection, and interactive visualizations.
 
+Live Demo: [Frontend URL](https://shipment-analyzer.vercel.app)  
+API: [Backend URL](https://shipment-analyzer-backend.onrender.com)
 ---
 
 ##  **Features**
